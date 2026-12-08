@@ -1,0 +1,1179 @@
+---
+import MainLayout from '@/layouts/MainLayout.astro';
+---
+
+<MainLayout 
+  title="LCF Connect · Digital Business Card" 
+  description="La Casa Fresh digital connection hub." 
+  lang="en"
+  hideGlobalUI={true}
+>
+  <!-- We use a custom class to prevent layout conflicts -->
+  <div class="lcf-connect-wrapper">
+    
+    <div class="bg-accent bg-accent-1"></div>
+<div class="bg-accent bg-accent-2"></div>
+
+<!-- Language Switcher 
+<div class="lang-switcher" role="group" aria-label="Language">
+  <button class="lang-btn active" data-lang="en">EN</button>
+  <button class="lang-btn" data-lang="es">ES</button>
+</div>
+-->
+
+<main class="connect-page">
+  <article class="connect-card" id="vcard" aria-labelledby="staff-name">
+
+    <!-- Brand Header -->
+    <header class="vcard-brand">
+      <a href="#" class="brand-logo" aria-label="La Casa Fresh">
+        <img src="/img/LCF_MXUSA_logo.svg" alt="La Casa Fresh" class="w-26 h-26">
+      </a>
+      <span class="brand-label">Connect</span>
+    </header>
+
+    <!-- Profile Switcher (demo only) 
+    <div class="profile-switcher" role="tablist" aria-label="Select staff profile">
+      <span class="profile-switcher-label">Demo:</span>
+      <button class="profile-switcher-btn active" data-profile="alex">Alex Rivera</button>
+      <button class="profile-switcher-btn" data-profile="maria">María González</button>
+      <button class="profile-switcher-btn" data-profile="carlos">Carlos Mendoza</button>
+    </div>
+    -->
+
+    <!-- Identity -->
+ <section class="vcard-identity">
+  <div class="vcard-avatar-wrap">
+    <div class="vcard-initials" id="staff-avatar" aria-hidden="true">AR</div>
+    <div class="vcard-status" title="Available"></div>
+  </div>
+  
+  <h1 class="vcard-name" id="staff-name">Alex Rivera</h1>
+  <p class="vcard-role" id="staff-role">International Sales Manager</p>
+  
+  <div class="vcard-meta">
+    <span class="vcard-meta-item" id="staff-location">📍 Pharr, TX</span>
+    <span class="vcard-meta-dot"></span>
+    <span class="vcard-meta-item" id="staff-langs">EN · ES</span>
+  </div>
+  <div>
+    <!-- Social Links  -->
+  <nav class="vcard-social-links vcard-social-links--compact" aria-label="Professional social profiles" id="social-links">
+    <!-- Populated by JS -->
+  </nav>
+</div>
+
+  
+  <p class="vcard-bio" id="staff-bio">Your direct contact for fresh Mexican produce, wholesale opportunities, and distribution inquiries across the United States.</p>
+
+  
+</section>
+
+
+
+    <!-- Primary Actions -->
+    <section class="vcard-primary-actions" aria-label="Contact options">
+      <a href="#" class="vcard-button vcard-button-primary" id="btn-whatsapp" data-cta="whatsapp" data-staff="alex-rivera">
+        <span class="btn-icon">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+          </svg>
+        </span>
+        <span id="whatsapp-label">Start a WhatsApp conversation</span>
+      </a>
+
+      <div class="vcard-action-grid">
+        <a href="#" class="vcard-button vcard-button-secondary" id="btn-save" data-cta="save_contact" data-staff="alex-rivera" download="alex-rivera-lcf.vcf">
+          <span class="btn-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18">
+              <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"/>
+            </svg>
+          </span>
+          <span id="save-label">Save contact</span>
+        </a>
+        <a href="#" class="vcard-button vcard-button-secondary" id="btn-email" data-cta="email" data-staff="alex-rivera">
+          <span class="btn-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+              <polyline points="22,6 12,13 2,6"/>
+            </svg>
+          </span>
+          <span id="email-label">Send email</span>
+        </a>
+        <a href="#" class="vcard-button vcard-button-secondary" id="btn-call" data-cta="phone" data-staff="alex-rivera">
+          <span class="btn-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18">
+              <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/>
+            </svg>
+          </span>
+          <span id="call-label">Call</span>
+        </a>
+      </div>
+    </section>
+
+
+
+    <!-- Share -->
+    <div class="vcard-share-row">
+      <button class="share-btn" id="btn-share" data-cta="share_profile" data-staff="alex-rivera">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14">
+          <circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/>
+          <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
+        </svg>
+        <span id="share-label">Share profile</span>
+      </button>
+    </div>
+
+    <!-- Business Links -->
+    <section class="vcard-business-links">
+      <h2 class="section-heading" id="business-heading">How can I help?</h2>
+      <div class="vcard-link-list" id="business-links">
+        <!-- Populated by JS -->
+      </div>
+    </section>
+
+    <!-- Company -->
+    <section class="vcard-company">
+      <h2 id="company-heading">Meet La Casa Fresh</h2>
+      <p id="company-desc">Fresh Mexican produce. Strong sourcing relationships. Reliable commercial connections between Mexico and the United States.</p>
+      <a href="#" class="vcard-company-link" data-cta="company_profile" id="company-link">
+        <span id="company-link-label">Discover our company</span>
+        <span>↗</span>
+      </a>
+    </section>
+
+    
+
+    <!-- Footer -->
+    <footer class="vcard-footer">
+      <div class="vcard-footer-brand flex items-stretch justify-center">
+        <img src="/img/LaCasaFresh_Logo_WHITE_F.svg" alt="La Casa Fresh" class="w-30 h-30">
+      </div>
+      <a href="https://lacasafresh.com" class="vcard-footer-website">lacasafresh.com</a>
+
+<!-- LCF Corporate Social Links -->
+  <nav class="vcard-footer-socials" aria-label="La Casa Fresh social media">
+    <a href="https://linkedin.com/company/lacasafresh" target="_blank" rel="noopener noreferrer" aria-label="La Casa Fresh on LinkedIn" class="footer-social-link">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.063 2.063 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+    </a>
+    <a href="https://instagram.com/lacasafresh" target="_blank" rel="noopener noreferrer" aria-label="La Casa Fresh on Instagram" class="footer-social-link">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+    </a>
+    <a href="https://facebook.com/lacasafresh" target="_blank" rel="noopener noreferrer" aria-label="La Casa Fresh on Facebook" class="footer-social-link">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+    </a>
+  </nav>
+
+
+
+
+      <div class="vcard-footer-tagline" id="footer-tagline">Fresh connections start here.</div>
+    </footer>
+
+  </article>
+</main>
+
+<!-- Toast -->
+<div class="toast" id="toast" role="status" aria-live="polite">
+  <span class="toast-icon">✓</span>
+  <span id="toast-message">Link copied to clipboard</span>
+</div>
+
+  </div>
+
+  <style is:global>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --yellow: #FEDD00;
+    --green: #4A7729;
+    --green-dark: #2d4a18;
+    --black: #0a0a0a;
+    --white: #ffffff;
+    --cream: #f5f3ee;
+    --gray: #6b6b6b;
+    --gray-light: #e8e6e1;
+    --gray-dark: #2a2a2a;
+    --font-display: 'Londrina Solid', system-ui, sans-serif;
+    --font-body: 'Inter', -apple-system, sans-serif;
+  }
+
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: var(--font-body);
+    background: var(--cream);
+    color: var(--black);
+    min-height: 100vh;
+    -webkit-font-smoothing: antialiased;
+    position: relative;
+    overflow-x: hidden;
+  }
+
+  /* Subtle grain texture */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.35'/%3E%3C/svg%3E");
+    opacity: 0.4;
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  /* Background accent shapes */
+  .bg-accent {
+    position: fixed;
+    pointer-events: none;
+    z-index: 0;
+    border-radius: 50%;
+    filter: blur(80px);
+    opacity: 0.5;
+  }
+  .bg-accent-1 {
+    width: 500px; height: 500px;
+    background: radial-gradient(circle, var(--green) 0%, transparent 70%);
+    top: -150px; right: -150px;
+  }
+  .bg-accent-2 {
+    width: 400px; height: 400px;
+    background: radial-gradient(circle, var(--yellow) 0%, transparent 70%);
+    bottom: -100px; left: -100px;
+    opacity: 0.3;
+  }
+
+  /* Main container */
+  .connect-page {
+    position: relative;
+    z-index: 1;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    padding: 2rem 1rem 3rem;
+  }
+
+  .connect-card {
+    width: 100%;
+    max-width: 520px;
+    background: var(--white);
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 30px 80px rgba(0, 0, 0, 0.08), 0 10px 30px rgba(0, 0, 0, 0.04);
+    position: relative;
+  }
+
+  /* ===== BRAND HEADER ===== */
+  .vcard-brand {
+    background: var(--black);
+    padding: 1.5rem 1.75rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .vcard-brand::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--yellow) 0%, var(--green) 50%, var(--yellow) 100%);
+  }
+  .brand-logo {
+    font-family: var(--font-display);
+    font-size: 1.4rem;
+    color: var(--white);
+    text-decoration: none;
+    letter-spacing: -0.01em;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+  .brand-logo span { color: var(--yellow); }
+  .brand-logo-mark {
+    width: 32px; height: 32px;
+    background: var(--yellow);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-display);
+    color: var(--black);
+    font-size: 0.9rem;
+    font-weight: 400;
+  }
+  .brand-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    color: var(--yellow);
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+  .brand-label::before {
+    content: '';
+    width: 20px; height: 1px;
+    background: var(--yellow);
+  }
+
+  /* ===== PROFILE SWITCHER (for demo) ===== */
+  .profile-switcher {
+    background: var(--black);
+    padding: 0 1.75rem 1.25rem;
+    display: flex;
+    gap: 0.5rem;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .profile-switcher::-webkit-scrollbar { display: none; }
+  .profile-switcher-label {
+    font-size: 0.65rem;
+    color: rgba(255,255,255,0.4);
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    padding: 0.5rem 0;
+    white-space: nowrap;
+  }
+  .profile-switcher-btn {
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.15);
+    color: var(--white);
+    padding: 0.4rem 0.9rem;
+    border-radius: 100px;
+    font-size: 0.75rem;
+    font-weight: 500;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: all 0.2s ease;
+    font-family: var(--font-body);
+  }
+  .profile-switcher-btn:hover { background: rgba(255,255,255,0.15); }
+  .profile-switcher-btn.active {
+    background: var(--yellow);
+    color: var(--black);
+    border-color: var(--yellow);
+    font-weight: 700;
+  }
+
+  /* ===== IDENTITY SECTION ===== */
+  .vcard-identity {
+    padding: 2.5rem 1.75rem 1.5rem;
+    text-align: center;
+    position: relative;
+  }
+  .vcard-avatar-wrap {
+    position: relative;
+    width: 128px; height: 128px;
+    margin: 0 auto 1.5rem;
+  }
+  .vcard-avatar {
+    width: 100%; height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid var(--white);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+    background: linear-gradient(135deg, var(--green) 0%, var(--green-dark) 100%);
+  }
+  .vcard-initials {
+    width: 100%; height: 100%;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--green) 0%, var(--green-dark) 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-display);
+    font-size: 3rem;
+    color: var(--yellow);
+    letter-spacing: -0.02em;
+    border: 4px solid var(--white);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+  }
+  .vcard-status {
+    position: absolute;
+    bottom: 6px; right: 6px;
+    width: 20px; height: 20px;
+    background: #22c55e;
+    border: 3px solid var(--white);
+    border-radius: 50%;
+  }
+  .vcard-name {
+    font-family: var(--font-display);
+    font-size: 2.25rem;
+    text-transform: uppercase;
+    line-height: 1;
+    margin-bottom: 0.5rem;
+    letter-spacing: -0.01em;
+  }
+  .vcard-role {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--green);
+    margin-bottom: 0.25rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+  .vcard-meta {
+    font-size: 0.8rem;
+    color: var(--gray);
+    margin-bottom: 1.25rem;
+    display: flex;
+    justify-content: center;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+  }
+  .vcard-meta-item {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+  }
+  .vcard-meta-dot {
+    width: 3px; height: 3px;
+    background: var(--gray);
+    border-radius: 50%;
+  }
+  .vcard-bio {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: var(--gray-dark);
+    max-width: 420px;
+    margin: 0 auto;
+    padding: 0 0.5rem;
+  }
+
+  /* ===== PRIMARY ACTIONS ===== */
+  .vcard-primary-actions {
+    padding: 1.5rem 1.75rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+  .vcard-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 0.6rem;
+    padding: 1rem 1.25rem;
+    border-radius: 14px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: all 0.2s ease;
+    cursor: pointer;
+    border: none;
+    font-family: var(--font-body);
+    width: 100%;
+  }
+  .vcard-button-primary {
+    background: var(--green);
+    color: var(--white);
+    box-shadow: 0 4px 12px rgba(74, 119, 41, 0.25);
+  }
+  .vcard-button-primary:hover {
+    background: var(--green-dark);
+    transform: translateY(-1px);
+    box-shadow: 0 6px 16px rgba(74, 119, 41, 0.35);
+  }
+  .vcard-button-primary:active { transform: translateY(0); }
+  .vcard-button-primary .btn-icon {
+    width: 20px; height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .vcard-action-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.6rem;
+  }
+  .vcard-button-secondary {
+    background: var(--cream);
+    color: var(--black);
+    padding: 0.85rem 0.5rem;
+    font-size: 0.8rem;
+    border: 1px solid var(--gray-light);
+  }
+  .vcard-button-secondary:hover {
+    background: var(--yellow);
+    border-color: var(--yellow);
+    transform: translateY(-1px);
+  }
+  .vcard-button-secondary .btn-icon {
+    width: 18px; height: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 0.25rem;
+  }
+  .vcard-button-secondary {
+    flex-direction: column;
+    gap: 0.15rem;
+  }
+
+  /* ===== SHARE BUTTON ===== */
+  .vcard-share-row {
+    padding: 0 1.75rem;
+    display: flex;
+    justify-content: center;
+  }
+  .share-btn {
+    background: transparent;
+    border: 1px dashed var(--gray-light);
+    color: var(--gray);
+    padding: 0.6rem 1rem;
+    border-radius: 100px;
+    font-size: 0.75rem;
+    font-weight: 500;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    transition: all 0.2s ease;
+    font-family: var(--font-body);
+  }
+  .share-btn:hover {
+    border-color: var(--green);
+    color: var(--green);
+    background: rgba(74, 119, 41, 0.04);
+  }
+  .share-btn.copied {
+    border-color: var(--green);
+    color: var(--green);
+    background: rgba(74, 119, 41, 0.08);
+  }
+
+  /* ===== BUSINESS LINKS ===== */
+  .vcard-business-links {
+    padding: 1.75rem 1.75rem 1rem;
+  }
+  .section-heading {
+    font-family: var(--font-display);
+    font-size: 1.25rem;
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+  }
+  .section-heading::before {
+    content: '';
+    width: 24px; height: 2px;
+    background: var(--green);
+  }
+  .vcard-link-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  .vcard-link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 1.1rem;
+    background: var(--cream);
+    border-radius: 12px;
+    text-decoration: none;
+    color: var(--black);
+    font-weight: 500;
+    font-size: 0.9rem;
+    transition: all 0.2s ease;
+    border: 1px solid transparent;
+  }
+  .vcard-link:hover {
+    background: var(--white);
+    border-color: var(--green);
+    transform: translateX(4px);
+  }
+  .vcard-link-text {
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+  }
+  .vcard-link small {
+    font-size: 0.72rem;
+    color: var(--gray);
+    font-weight: 400;
+  }
+  .vcard-link-arrow {
+    color: var(--green);
+    font-size: 1.1rem;
+    transition: transform 0.2s ease;
+  }
+  .vcard-link:hover .vcard-link-arrow { transform: translateX(3px); }
+
+  /* ===== COMPANY SECTION ===== */
+  .vcard-company {
+    margin: 1.5rem 1.75rem;
+    padding: 1.5rem;
+    background: linear-gradient(135deg, var(--black) 0%, #1a1a1a 100%);
+    border-radius: 16px;
+    color: var(--white);
+    position: relative;
+    overflow: hidden;
+  }
+  .vcard-company::before {
+    content: '';
+    position: absolute;
+    top: -30px; right: -30px;
+    width: 120px; height: 120px;
+    background: radial-gradient(circle, var(--yellow) 0%, transparent 70%);
+    opacity: 0.15;
+    border-radius: 50%;
+  }
+  .vcard-company h2 {
+    font-family: var(--font-display);
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    margin-bottom: 0.75rem;
+    color: var(--yellow);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+  .vcard-company h2::before {
+    content: '';
+    width: 16px; height: 2px;
+    background: var(--yellow);
+  }
+  .vcard-company p {
+    font-size: 0.85rem;
+    line-height: 1.6;
+    color: rgba(255,255,255,0.75);
+    margin-bottom: 1rem;
+  }
+  .vcard-company-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    color: var(--yellow);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.85rem;
+    transition: gap 0.2s ease;
+  }
+  .vcard-company-link:hover { gap: 0.7rem; }
+
+  /* ===== SOCIAL LINKS ===== */
+  .vcard-social-links {
+    padding: 0 1.75rem 1.5rem;
+    display: flex;
+    justify-content: center;
+    gap: 0.75rem;
+  }
+  .social-link {
+    width: 52px; height: 52px;
+    border-radius: 50%;
+    background: var(--cream);
+    border: 1px solid var(--gray-light);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    color: var(--black);
+    transition: all 0.2s ease;
+  }
+  .social-link:hover {
+    background: var(--black);
+    color: var(--yellow);
+    border-color: var(--black);
+    transform: translateY(-2px);
+  }
+  .social-link svg { width: 22px; height: 22px; }
+
+  /* ===== FOOTER ===== */
+  .vcard-footer {
+    background: var(--black);
+    color: var(--white);
+    padding: 1.75rem;
+    text-align: center;
+    position: relative;
+  }
+  .vcard-footer::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, var(--yellow), transparent);
+  }
+  .vcard-footer-brand {
+    font-family: var(--font-display);
+    font-size: 1.1rem;
+    letter-spacing: 0.1em;
+    margin-bottom: 0.25rem;
+  }
+  .vcard-footer-brand span { color: var(--yellow); }
+  .vcard-footer-website {
+    color: rgba(255,255,255,0.6);
+    text-decoration: none;
+    font-size: 0.8rem;
+    margin-bottom: 0.75rem;
+    display: inline-block;
+    transition: color 0.2s ease;
+  }
+  .vcard-footer-website:hover { color: var(--yellow); }
+  .vcard-footer-tagline {
+    font-size: 0.7rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.4);
+  }
+
+  /* Footer Social Links */
+.vcard-footer-socials {
+  display: flex;
+  justify-content: center;
+  gap: 1.25rem;
+  margin: 1rem 0;
+}
+
+.footer-social-link {
+  color: rgba(255, 255, 255, 0.4);
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.footer-social-link:hover {
+  color: var(--yellow);
+  transform: translateY(-2px);
+}
+
+.footer-social-link svg {
+  width: 20px;
+  height: 20px;
+}
+
+  /* ===== TOAST NOTIFICATION ===== */
+  .toast {
+    position: fixed;
+    bottom: 2rem;
+    left: 50%;
+    transform: translateX(-50%) translateY(100px);
+    background: var(--black);
+    color: var(--white);
+    padding: 0.85rem 1.5rem;
+    border-radius: 100px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    z-index: 1000;
+    opacity: 0;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    pointer-events: none;
+  }
+  .toast.visible {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+  .toast-icon {
+    width: 18px; height: 18px;
+    background: var(--green);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.7rem;
+  }
+
+  /* ===== LANGUAGE SWITCHER ===== */
+  .lang-switcher {
+    position: fixed;
+    top: 1rem;
+    right: 1rem;
+    z-index: 100;
+    background: var(--white);
+    border-radius: 100px;
+    padding: 0.3rem;
+    display: flex;
+    gap: 0.25rem;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  }
+  .lang-btn {
+    padding: 0.4rem 0.8rem;
+    border-radius: 100px;
+    border: none;
+    background: transparent;
+    font-size: 0.75rem;
+    font-weight: 600;
+    cursor: pointer;
+    font-family: var(--font-body);
+    color: var(--gray);
+    transition: all 0.2s ease;
+  }
+  .lang-btn.active {
+    background: var(--black);
+    color: var(--white);
+  }
+
+  /* ===== RESPONSIVE ===== */
+  @media (max-width: 560px) {
+    .connect-page { padding: 0; }
+    .connect-card { border-radius: 0; min-height: 100vh; }
+    body { background: var(--white); }
+    .bg-accent { display: none; }
+    .vcard-name { font-size: 2rem; }
+    .vcard-avatar-wrap { width: 112px; height: 112px; }
+  }
+
+  @media (min-width: 768px) {
+    .connect-page { padding: 3rem 1rem 4rem; align-items: flex-start; }
+    .connect-card { margin-top: 1rem; }
+  }
+
+  /* ===== REDUCED MOTION ===== */
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+    .vcard-link:hover { transform: none; }
+    .vcard-button-primary:hover { transform: none; }
+    .vcard-button-secondary:hover { transform: none; }
+    .social-link:hover { transform: none; }
+  }
+
+  /* ===== FOCUS STATES ===== */
+  a:focus-visible, button:focus-visible {
+    outline: 2px solid var(--yellow);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+</style>
+  
+  <script is:inline>
+  // ===== STAFF DATA (fictitious sample for demo) =====
+  const staffData = {
+    'alex-rivera': {
+      slug: 'alex-rivera',
+      name: 'Jorge Manzo',
+      initials: 'JM',
+      role: {
+        en: 'International Sales Manager',
+        es: 'Director de Compras y Ventas '
+      },
+      location: { en: 'Pharr, TX', es: 'Uruapan, MX' },
+      languages: ['EN', 'ES'],
+      bio: {
+        en: 'Your direct contact for fresh Mexican produce, wholesale opportunities, and distribution inquiries across the United States.',
+        es: 'Tu contacto directo para producto fresco mexicano, oportunidades de mayoreo e cotización de distribución en Estados Unidos.'
+      },
+      email: 'jorge@lacasafresh.com',
+      phone: '+5214521287338',
+      whatsapp: '14521287338',
+      businessLinks: {
+        en: [
+          { label: 'Request wholesale pricing', description: 'Get current market rates', href: '#' },
+          { label: 'Check product availability', description: 'Real-time inventory', href: '#' },
+          { label: 'Explore our products', description: 'Full portfolio', href: '#' }
+        ],
+        es: [
+          { label: 'Solicitar precios de mayoreo', description: 'Tarifas actuales del mercado', href: '#' },
+          { label: 'Verificar disponibilidad', description: 'Inventario en tiempo real', href: '#' },
+          { label: 'Explorar productos', description: 'Portafolio completo', href: '#' }
+        ]
+      },
+      social: [
+         { platform: 'LinkedIn', href: 'https://www.linkedin.com/in/jorge-luis-manzo-alcantar-626b4a1aa', icon: 'linkedin' },
+         { platform: 'Facebook', href: 'https://facebook.com/lacasafresh', icon: 'facebook' },
+         { platform: 'Instagram', href: 'https://instagram.com/lacasafresh', icon: 'instagram' }
+      ]
+    },
+    'maria-gonzalez': {
+      slug: 'maria-gonzalez',
+      name: 'María González',
+      initials: 'MG',
+      role: {
+        en: 'Grower Relations Director',
+        es: 'Directora de Relaciones con Productores'
+      },
+      location: { en: 'Michoacán, MX', es: 'Michoacán, MX' },
+      languages: ['ES', 'EN'],
+      bio: {
+        en: 'Connecting Mexican growers and packing partners with reliable commercial opportunities in the U.S. market.',
+        es: 'Conectando productores y empacadores mexicanos con oportunidades comerciales confiables en el mercado de EE.UU.'
+      },
+      email: 'maria.gonzalez@lacasafresh.com',
+      phone: '+525555123456',
+      whatsapp: '525555123456',
+      businessLinks: {
+        en: [
+          { label: 'Explore sourcing partnerships', description: 'Grower program', href: '#' },
+          { label: 'Become an LCF supplier', description: 'Application process', href: '#' },
+          { label: 'Learn about our network', description: '500+ growers', href: '#' }
+        ],
+        es: [
+          { label: 'Explorar alianzas de abasto', description: 'Programa de productores', href: '#' },
+          { label: 'Ser proveedor LCF', description: 'Proceso de aplicación', href: '#' },
+          { label: 'Conocer nuestra red', description: '500+ productores', href: '#' }
+        ]
+      },
+      social: [
+        { platform: 'LinkedIn', href: '#', icon: 'linkedin' }
+      ]
+    },
+    'carlos-mendoza': {
+      slug: 'carlos-mendoza',
+      name: 'Carlos Mendoza',
+      initials: 'CM',
+      role: {
+        en: 'Operations Coordinator',
+        es: 'Coordinador de Operaciones'
+      },
+      location: { en: 'Pharr, TX', es: 'Pharr, TX' },
+      languages: ['ES', 'EN'],
+      bio: {
+        en: 'Supporting the coordination and movement of fresh produce across our distribution network.',
+        es: 'Apoyando la coordinación y movimiento de producto fresco a través de nuestra red de distribución.'
+      },
+      email: 'carlos.mendoza@lacasafresh.com',
+      phone: '+19565559876',
+      whatsapp: '19565559876',
+      businessLinks: {
+        en: [
+          { label: 'Contact operations team', description: 'Logistics support', href: '#' },
+          { label: 'Distribution information', description: 'FTL & LTL', href: '#' }
+        ],
+        es: [
+          { label: 'Contactar equipo de operaciones', description: 'Soporte logístico', href: '#' },
+          { label: 'Información de distribución', description: 'FTL y LTL', href: '#' }
+        ]
+      },
+      social: [
+        { platform: 'LinkedIn', href: '#', icon: 'linkedin' }
+      ]
+    }
+  };
+
+  // ===== TRANSLATIONS =====
+  const i18n = {
+    en: {
+      save: 'Save contact',
+      email: 'Send email',
+      call: 'Call',
+      whatsapp: 'Start a WhatsApp conversation',
+      connect: 'How can I help?',
+      company: 'Meet La Casa Fresh',
+      companyDesc: 'Fresh Mexican produce. Strong sourcing relationships. Reliable commercial connections between Mexico and the United States.',
+      companyLink: 'Discover our company',
+      share: 'Share profile',
+      shareCopied: 'Profile link copied',
+      tagline: 'Fresh connections start here.',
+      demo: 'Demo:'
+    },
+    es: {
+      save: 'Guardar contacto',
+      email: 'Enviar correo',
+      call: 'Llamar',
+      whatsapp: 'Contactar por WhatsApp',
+      connect: '¿Cómo puedo ayudarte?',
+      company: 'Conoce La Casa Fresh',
+      companyDesc: 'La Casa Fresh es una importadora y distribuidora en EE. UU. que conecta productos agrícolas mexicanos —como aguacates Hass, limas persas y ácidas, guayabas, nances, pimientos y hierbas— con mercados comerciales en todo el país. Con operaciones en Pharr, Texas, y Los Ángeles, California, ofrece abastecimiento, importación y distribución confiables durante todo el año a través de alianzas con productores y empacadores en México.',
+      companyLink: 'Conoce nuestra empresa',
+      share: 'Compartir perfil',
+      shareCopied: 'Enlace copiado',
+      tagline: 'Las conexiones frescas empiezan aquí.',
+      demo: 'Demo:'
+    }
+  };
+
+  // ===== STATE =====
+  let currentProfile = 'alex-rivera';
+  let currentLang = 'es';
+
+  // ===== ICONS =====
+  const icons = {
+     linkedin: '<svg viewBox="0 0 24 24" fill="currentColor" width="24" height="24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.063 2.063 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>',
+  
+    facebook: '<svg viewBox="0 0 24 24" fill="currentColor" width="24" height="24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>',
+  instagram: '<svg viewBox="0 0 24 24" fill="currentColor" width="24" height="24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>',
+  
+  arrow: '↗'
+  };
+
+  // ===== RENDER =====
+  function render() {
+    const staff = staffData[currentProfile];
+    const t = i18n[currentLang];
+
+    // Identity
+    document.getElementById('staff-avatar').textContent = staff.initials;
+    document.getElementById('staff-name').textContent = staff.name;
+    document.getElementById('staff-role').textContent = staff.role[currentLang];
+    document.getElementById('staff-location').textContent = `📍 ${staff.location[currentLang]}`;
+    document.getElementById('staff-langs').textContent = staff.languages.join(' · ');
+    document.getElementById('staff-bio').textContent = staff.bio[currentLang];
+
+    // Actions
+    document.getElementById('whatsapp-label').textContent = t.whatsapp;
+    document.getElementById('btn-whatsapp').href = `https://wa.me/${staff.whatsapp}?text=${encodeURIComponent(currentLang === 'es' ? `Hola ${staff.name.split(' ')[0]}, me gustaría conocer más sobre La Casa Fresh.` : `Hello ${staff.name.split(' ')[0]}, I'd like to learn more about La Casa Fresh.`)}`;
+    document.getElementById('btn-whatsapp').setAttribute('data-staff', staff.slug);
+
+    document.getElementById('save-label').textContent = t.save;
+    document.getElementById('btn-save').setAttribute('data-staff', staff.slug);
+
+    document.getElementById('email-label').textContent = t.email;
+    document.getElementById('btn-email').href = `mailto:${staff.email}`;
+    document.getElementById('btn-email').setAttribute('data-staff', staff.slug);
+
+    document.getElementById('call-label').textContent = t.call;
+    document.getElementById('btn-call').href = `tel:${staff.phone}`;
+    document.getElementById('btn-call').setAttribute('data-staff', staff.slug);
+
+    // Share
+    document.getElementById('share-label').textContent = t.share;
+    document.getElementById('btn-share').setAttribute('data-staff', staff.slug);
+
+    // Business links
+    document.getElementById('business-heading').textContent = t.connect;
+    const linksContainer = document.getElementById('business-links');
+    linksContainer.innerHTML = staff.businessLinks[currentLang].map(link => `
+      <a href="${link.href}" class="vcard-link" data-cta="business_link" data-staff="${staff.slug}">
+        <span class="vcard-link-text">
+          <span>${link.label}</span>
+          <small>${link.description}</small>
+        </span>
+        <span class="vcard-link-arrow">${icons.arrow}</span>
+      </a>
+    `).join('');
+
+    // Company
+    document.getElementById('company-heading').textContent = t.company;
+    document.getElementById('company-desc').textContent = t.companyDesc;
+    document.getElementById('company-link-label').textContent = t.companyLink;
+
+    // Social
+    const socialContainer = document.getElementById('social-links');
+    socialContainer.innerHTML = staff.social.map(s => `
+      <a href="${s.href}" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="${s.platform}">
+        ${icons[s.icon] || icons.linkedin}
+      </a>
+    `).join('');
+
+    // Footer
+    document.getElementById('footer-tagline').textContent = t.tagline;
+
+    // vCard download
+    setupVCardDownload(staff);
+
+    // Update page title
+    document.title = `LCF Connect · ${staff.name} — La Casa Fresh`;
+  }
+
+  // ===== VCARD GENERATION =====
+  function setupVCardDownload(staff) {
+    const btn = document.getElementById('btn-save');
+    const vcfContent = [
+      'BEGIN:VCARD',
+      'VERSION:3.0',
+      `N:${staff.name.split(' ')[1] || ''};${staff.name.split(' ')[0]};;;`,
+      `FN:${staff.name}`,
+      'ORG:La Casa Fresh',
+      `TITLE:${staff.role.en}`,
+      `TEL;TYPE=CELL:${staff.phone}`,
+      `EMAIL:${staff.email}`,
+      'URL:https://lacasafresh.com',
+      'END:VCARD'
+    ].join('\r\n');
+
+    const blob = new Blob([vcfContent], { type: 'text/vcard;charset=utf-8' });
+    const url = URL.createObjectURL(blob);
+    btn.href = url;
+    btn.download = `${staff.slug}-lcf.vcf`;
+  }
+
+  // ===== SHARE =====
+  document.getElementById('btn-share').addEventListener('click', async (e) => {
+    e.preventDefault();
+    const url = window.location.href;
+    const staff = staffData[currentProfile];
+    const t = i18n[currentLang];
+
+    try {
+      if (navigator.share) {
+        await navigator.share({
+          title: `${staff.name} · LCF Connect`,
+          text: staff.bio[currentLang],
+          url: url
+        });
+        trackEvent('connect_profile_share', { staff: staff.slug });
+      } else if (navigator.clipboard) {
+        await navigator.clipboard.writeText(url);
+        showToast(t.shareCopied);
+        const btn = document.getElementById('btn-share');
+        btn.classList.add('copied');
+        setTimeout(() => btn.classList.remove('copied'), 2000);
+        trackEvent('connect_profile_share', { staff: staff.slug, method: 'clipboard' });
+      }
+    } catch (err) {
+      console.error('Share failed:', err);
+    }
+  });
+
+  // ===== TOAST =====
+  function showToast(message) {
+    const toast = document.getElementById('toast');
+    document.getElementById('toast-message').textContent = message;
+    toast.classList.add('visible');
+    setTimeout(() => toast.classList.remove('visible'), 2500);
+  }
+
+  // ===== PROFILE SWITCHER =====
+  document.querySelectorAll('.profile-switcher-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.profile-switcher-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      currentProfile = `${btn.dataset.profile}-${btn.dataset.profile === 'alex' ? 'rivera' : btn.dataset.profile === 'maria' ? 'gonzalez' : 'mendoza'}`;
+      render();
+    });
+  });
+
+  // ===== LANGUAGE SWITCHER =====
+  document.querySelectorAll('.lang-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      currentLang = btn.dataset.lang;
+      document.documentElement.lang = currentLang;
+      render();
+    });
+  });
+
+  // ===== ANALYTICS TRACKING =====
+  function trackEvent(eventName, params = {}) {
+    console.log(`[GA4] ${eventName}`, params);
+    if (window.gtag) {
+      window.gtag('event', eventName, {
+        ...params,
+        language: currentLang
+      });
+    }
+  }
+
+  // Track all CTA clicks
+  document.addEventListener('click', (e) => {
+    const cta = e.target.closest('[data-cta]');
+    if (cta) {
+      const eventName = `connect_${cta.dataset.cta}_click`;
+      trackEvent(eventName, {
+        staff: cta.dataset.staff,
+        cta_type: cta.dataset.cta
+      });
+    }
+  });
+
+  // Track profile view
+  trackEvent('connect_profile_view', {
+    staff: currentProfile,
+    language: currentLang
+  });
+
+  // ===== INITIAL RENDER =====
+  render();
+</script>
+
+</MainLayout>

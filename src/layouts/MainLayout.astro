@@ -8,6 +8,7 @@ type Props = {
   canonical?: string;
   ogImage?: string;
   noindex?: boolean;
+  hideGlobalUI?: boolean;
 };
 
 const {
@@ -17,6 +18,7 @@ const {
   canonical,
   ogImage = '/og-default.jpg',
   noindex = false,
+  hideGlobalUI = false,
 } = Astro.props;
 
 const siteUrl = Astro.site ?? 'https://lacasafresh.com';
@@ -128,6 +130,11 @@ src="https://www.facebook.com/tr?id=1877152113470168&ev=PageView&noscript=1"
     <!-- GTM integration point (body) -->
      <AnalyticsBody />
     <slot />
+
+
+ {/* Only render these if hideGlobalUI is NOT true */}
+  {!hideGlobalUI && (
+    <>
     <!-- Floating Action Buttons -->
     <div class="fixed bottom-6 right-6 fab-container z-40">
         <a
@@ -143,7 +150,13 @@ src="https://www.facebook.com/tr?id=1877152113470168&ev=PageView&noscript=1"
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"></path>
             </svg>
         </button>
-    </div>
+    </div>  
+    </>
+  )}
+
+
+
+    
 
     <script is:inline>
         // Scroll to Top Button
